@@ -3,6 +3,19 @@
     "netlify": {
       "type": "http",
       "url": "https://mcp.netlify.com/mcp"
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--user-data-dir",
+        "${HOME}/.claude-playwright/shivambuilder",
+        "--browser",
+        "chromium"
+      ],
+      "env": {}
     }
   }
 }
