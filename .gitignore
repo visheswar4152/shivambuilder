@@ -24,3 +24,6 @@ pnpm-debug.log*
 # OS and editor files
 .DS_Store
 .idea/
+
+# Local Claude Code settings (personal, not shared)
+.claude/settings.local.json
